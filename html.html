@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css.css">
+    <title>Document</title>
+</head>
+<body class="body">
+    <button class="button">submit</button>
+    <div class="div1">
+        <h1>Thank You!</h1> <br>
+        <p class="p1">Your details has been succussfuly <br>
+        submitted. Thanks!</p>
+        <p class="ok">OK</p>
+    </div>
+    <script>
+        document.querySelector('.button').addEventListener('click', ()=> {
+            document.querySelector('div').className = "m";
+        });
+        document.querySelector('.ok').addEventListener('click', ()=> {
+                document.querySelector('div').className = 'hidden';
+            });
+    </script>
+</body>
+</html>

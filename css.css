@@ -1,0 +1,42 @@
+.body{
+    background-color: rgb(61, 61, 132);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+.button{
+    border-radius: 20px;
+    padding: 10px;
+    position: absolute;
+}
+.div1{
+    display: none;
+
+}
+.hidden{
+
+    display:none;
+
+}
+.m{
+    display: block;
+    background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        z-index: 1;
+        position: absolute;
+        transition: all 4s ease;
+        text-align: center;
+    }
+    .p1{
+        margin-top: -14px;
+        margin-bottom: 40px;
+    }
+    .ok{
+    color: white;
+    background-color: greenyellow;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    }
